@@ -1,4 +1,4 @@
-# 🌐 Global AI Infrastructure & Resource Footprint Tracker
+# 🌐 Global AI Infrastructure & Resource 👣 Footprint Tracker
 
 An end-to-end data analytics project focused on analyzing global AI infrastructure capacity, resource consumption, environmental footprint, and infrastructure stress using SQL, Python, and Power BI.
 
