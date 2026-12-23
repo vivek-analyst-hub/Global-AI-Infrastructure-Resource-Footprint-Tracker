@@ -1,0 +1,1 @@
+# -Global-AI-Infrastructure-Resource-Footprint-Tracker
