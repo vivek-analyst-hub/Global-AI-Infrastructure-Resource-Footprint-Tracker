@@ -144,8 +144,11 @@ SQL · MySQL · Python · Pandas · NumPy · Excel · Data Cleaning · Data Vali
 This project was developed as an independent data analytics portfolio project to demonstrate the application of analytical tools and techniques to a structured AI infrastructure dataset.
 The dataset is synthetic, and the analysis is intended for portfolio demonstration and exploratory purposes rather than actual operational, environmental, or investment decision-making.
 
+
 👨‍💻 Author
+
 Vivek Mahour
+
 Aspiring Data Analyst
 
 
