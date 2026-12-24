@@ -1,4 +1,5 @@
 **🌐 Global AI Infrastructure & Resource 👣 Footprint Tracker**
+
 An end-to-end data analytics project focused on analyzing global AI infrastructure capacity, resource consumption, environmental footprint, and infrastructure stress using SQL, Python, and Power BI.
 
 📌 Overview
@@ -146,9 +147,7 @@ The dataset is synthetic, and the analysis is intended for portfolio demonstrati
 
 
 👨‍💻 Author
-
 Vivek Mahour
-
 Aspiring Data Analyst
 
 
